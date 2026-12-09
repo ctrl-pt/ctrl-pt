@@ -1,13 +1,13 @@
 {
-  "snapshot": "2026-12-08",
-  "fetchedAt": "2026-12-08T20:56:37.713106+00:00",
+  "snapshot": "2026-12-09",
+  "fetchedAt": "2026-12-09T05:32:39.506109+00:00",
   "source": "github-public-calendar-and-api",
-  "totalContributions": 551,
-  "originalRepoCount": 9,
+  "totalContributions": 554,
+  "originalRepoCount": 10,
   "account": {
     "login": "ctrl-pt",
     "followers": 2,
-    "public_repos": 23
+    "public_repos": 24
   },
   "weeks": [
     [
@@ -2313,9 +2313,15 @@
       },
       {
         "date": "2026-12-08",
+        "contributionLevel": 2,
+        "contributionCount": 3,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-09",
         "contributionLevel": 0,
         "contributionCount": 0,
-        "weekday": 2
+        "weekday": 3
       }
     ]
   ],
@@ -2535,6 +2541,42 @@
       }
     },
     {
+      "name": "recall-desk",
+      "url": "https://github.com/ctrl-pt/recall-desk",
+      "description": "Browser-based flashcards, code quizzes, and Leitner spaced repetition.",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 103991,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 854,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          },
+          {
+            "size": 33312,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      }
+    },
+    {
       "name": "safesteps",
       "url": "https://github.com/ctrl-pt/safesteps",
       "description": "Accessibility-first sample route comparison prototype.",
@@ -2559,6 +2601,6 @@
   ],
   "range": [
     "2025-12-07",
-    "2026-12-08"
+    "2026-12-09"
   ]
 }
