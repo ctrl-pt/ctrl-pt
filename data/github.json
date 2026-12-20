@@ -1,8 +1,8 @@
 {
-  "snapshot": "2026-12-19",
-  "fetchedAt": "2026-12-19T23:24:52.149702+00:00",
+  "snapshot": "2026-12-20",
+  "fetchedAt": "2026-12-20T02:16:50.717035+00:00",
   "source": "github-public-calendar-and-api",
-  "totalContributions": 545,
+  "totalContributions": 534,
   "originalRepoCount": 9,
   "account": {
     "login": "ctrl-pt",
@@ -10,50 +10,6 @@
     "public_repos": 23
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-14",
-        "contributionLevel": 0,
-        "contributionCount": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-15",
-        "contributionLevel": 0,
-        "contributionCount": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-16",
-        "contributionLevel": 4,
-        "contributionCount": 7,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-17",
-        "contributionLevel": 0,
-        "contributionCount": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-18",
-        "contributionLevel": 2,
-        "contributionCount": 3,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-19",
-        "contributionLevel": 0,
-        "contributionCount": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-20",
-        "contributionLevel": 1,
-        "contributionCount": 1,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -2341,6 +2297,14 @@
         "contributionCount": 0,
         "weekday": 6
       }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "contributionLevel": 0,
+        "contributionCount": 0,
+        "weekday": 0
+      }
     ]
   ],
   "repos": [
@@ -2582,7 +2546,7 @@
     }
   ],
   "range": [
-    "2025-12-14",
-    "2026-12-19"
+    "2025-12-21",
+    "2026-12-20"
   ]
 }
