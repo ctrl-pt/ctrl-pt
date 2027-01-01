@@ -1,13 +1,13 @@
 {
   "snapshot": "2027-01-01",
-  "fetchedAt": "2027-01-01T07:13:31.676755+00:00",
+  "fetchedAt": "2027-01-01T15:54:14.505971+00:00",
   "source": "github-public-calendar-and-api",
   "totalContributions": 532,
-  "originalRepoCount": 11,
+  "originalRepoCount": 9,
   "account": {
     "login": "ctrl-pt",
     "followers": 2,
-    "public_repos": 25
+    "public_repos": 23
   },
   "weeks": [
     [
@@ -2339,56 +2339,6 @@
   ],
   "repos": [
     {
-      "name": "aer-racecapture-mk4-guide",
-      "url": "https://github.com/ctrl-pt/aer-racecapture-mk4-guide",
-      "description": "RaceCapture Pro MK4 research and onboarding guide for Anteater Electric Racing Data Acquisition",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "Rust",
-        "color": "#dea584"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 246805,
-            "node": {
-              "name": "Rust",
-              "color": "#dea584"
-            }
-          },
-          {
-            "size": 10399,
-            "node": {
-              "name": "PowerShell",
-              "color": "#012456"
-            }
-          },
-          {
-            "size": 15814,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          },
-          {
-            "size": 36343,
-            "node": {
-              "name": "Slint",
-              "color": "#2379F4"
-            }
-          },
-          {
-            "size": 12202,
-            "node": {
-              "name": "Lua",
-              "color": "#000080"
-            }
-          }
-        ]
-      }
-    },
-    {
       "name": "airaware",
       "url": "https://github.com/ctrl-pt/airaware",
       "description": "A sample air-quality day planner with transparent illustrative data.",
@@ -2485,77 +2435,6 @@
             "node": {
               "name": "HTML",
               "color": "#e34c26"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "name": "driverless",
-      "url": "https://github.com/ctrl-pt/driverless",
-      "description": null,
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 68214,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          },
-          {
-            "size": 24508,
-            "node": {
-              "name": "Rust",
-              "color": "#dea584"
-            }
-          },
-          {
-            "size": 39193,
-            "node": {
-              "name": "HTML",
-              "color": "#e34c26"
-            }
-          },
-          {
-            "size": 21821,
-            "node": {
-              "name": "CSS",
-              "color": "#663399"
-            }
-          },
-          {
-            "size": 51,
-            "node": {
-              "name": "Batchfile",
-              "color": "#C1F12E"
-            }
-          },
-          {
-            "size": 88053,
-            "node": {
-              "name": "JavaScript",
-              "color": "#f1e05a"
-            }
-          },
-          {
-            "size": 8471,
-            "node": {
-              "name": "PLpgSQL",
-              "color": "#336790"
-            }
-          },
-          {
-            "size": 88523,
-            "node": {
-              "name": "TypeScript",
-              "color": "#3178c6"
             }
           }
         ]
